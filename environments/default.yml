@@ -1,4 +1,4 @@
-name: sam3d-objects
+name: mvsam3d
 channels:
   - conda-forge
 dependencies:
